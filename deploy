@@ -1,7 +1,7 @@
 git pull
-source venv/bin/activate  # 사용 중이면
-pip install -r requirements.txt  # 의존성 바뀐 경우만
+source venv/bin/activate
+pip install -r requirements.txt
 python manage.py migrate
 python manage.py collectstatic --noinput
 sudo systemctl restart gunicorn
-sudo systemctl reload nginx  # 설정 바뀐 경우만
+sudo systemctl reload nginx
